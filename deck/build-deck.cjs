@@ -295,8 +295,17 @@ async function icon(name, color, size = 256) {
       s.addText(h, { x: x + 0.3, y: y + 0.22, w: 5.4, h: 0.38, fontFace: FONT, fontSize: 17, bold: true, color: 'FFFFFF', margin: 0 });
       s.addText(b, { x: x + 0.3, y: y + 0.66, w: 5.4, h: 1.0, fontFace: FONT, fontSize: 13, color: 'C3CCD3', margin: 0, valign: 'top' });
     });
+    s.addText(
+      [
+        { text: 'Live demo  ', options: { color: C.mist } },
+        { text: 'mulescope-one.vercel.app', options: { color: 'F6C35B', bold: true, hyperlink: { url: 'https://mulescope-one.vercel.app' } } },
+        { text: '     Code  ', options: { color: C.mist } },
+        { text: 'github.com/DG10911/mulescope', options: { color: 'F6C35B', bold: true, hyperlink: { url: 'https://github.com/DG10911/mulescope' } } },
+      ],
+      { x: 0.6, y: 6.12, w: 12.1, h: 0.35, fontFace: FONT, fontSize: 14, margin: 0 },
+    );
     s.addText('All banks, people and transactions in this project are synthetic. MuleScope is a simulation and makes no claim about any real account.', {
-      x: 0.6, y: 6.35, w: 12.1, h: 0.4, fontFace: FONT, fontSize: 11.5, italic: true, color: C.mist, margin: 0,
+      x: 0.6, y: 6.52, w: 12.1, h: 0.3, fontFace: FONT, fontSize: 11, italic: true, color: C.mist, margin: 0,
     });
     footer(s, 7, true);
   }

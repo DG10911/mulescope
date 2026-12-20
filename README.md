@@ -2,6 +2,10 @@
 
 **Hackday 2.0, challenge FIN06: Cross-Bank Mule Network Detection (Graph Demo).**
 
+**Live demo: https://mulescope-one.vercel.app** · Code: https://github.com/DG10911/mulescope · Deck: [`deck/MuleScope-FIN06.pptx`](deck/MuleScope-FIN06.pptx) · Video: [`deck/MuleScope-demo.mp4`](deck/MuleScope-demo.mp4)
+
+Open the live demo and press **Watch the 60-second demo** for a guided tour, or **Live month** to watch a month of alerts arrive.
+
 MuleScope finds mule networks that move scam money across banks. It generates a month of synthetic banking for five fictional banks, plants mule rings alongside legitimate accounts that look suspicious on purpose, and scores every account with reasons an analyst can check. It then groups alerts into rings, lists the customers who were probably scammed, and measures precision, recall and false alarms against the planted truth.
 
 > Simulation only. Every bank, person and transaction is synthetic. No real data, credentials or identifiers are used.
