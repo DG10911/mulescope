@@ -46,13 +46,14 @@ async function icon(name, color, size = 256) {
   const title = (s, text, opts = {}) =>
     s.addText(text, { x: 0.6, y: 0.78, w: opts.w || 12.1, h: opts.h || 0.9, fontFace: FONT, fontSize: opts.size || 34, bold: true, color: opts.color || C.ink, margin: 0, valign: 'top' });
   const footer = (s, n, dark = false) =>
-    s.addText(`MuleScope  |  Hackday 2.0, FIN06  |  ${n} / 7`, { x: 0.6, y: 7.0, w: 6, h: 0.25, fontFace: FONT, fontSize: 10, color: dark ? C.mist : C.ink3, margin: 0 });
+    s.addText(`MuleScope  |  Team KAVACH  |  Hackday 2.0, FIN06  |  ${n} / 7`, { x: 0.6, y: 7.0, w: 6, h: 0.25, fontFace: FONT, fontSize: 10, color: dark ? C.mist : C.ink3, margin: 0 });
 
   // ---------- 1. Problem statement ----------
   {
     const s = pres.addSlide();
     s.background = { color: C.ink };
     label(s, 'Problem statement', { color: C.coral });
+    s.addText('Team KAVACH  |  Devansh Goenka  |  SRM University KTR', { x: 6.9, y: 0.42, w: 5.85, h: 0.3, fontFace: FONT, fontSize: 12, bold: true, color: 'F6C35B', align: 'right', margin: 0 });
     s.addText('Scam money hides in the gaps between banks', {
       x: 0.6, y: 0.85, w: 6.4, h: 1.9, fontFace: FONT, fontSize: 40, bold: true, color: 'FFFFFF', margin: 0, valign: 'top',
     });
